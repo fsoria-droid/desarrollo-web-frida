@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!--1. Los metadatos-->
+<meta charset="UTF-8">
+  <meta name="description" content="Fundacion Amor para Todos">
+  <meta name="keywords" content="adopcion mascotas, perros, gatos, fundaciones de adopcion, adoptar">
+  <meta name="author" content="Frida Soria">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--2. Título de la página que aparece en el buscador-->
+  <title>Amor para Todos</title>
+  <!--3. Enlace al archivo CSS-->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!--hasta acá va el head-->
+<body>
+    <header class="header">
+        <div class="container header-inner">
+        <a class="logo" href="#">
+             <img src="img/logo.jpg" alt="Logo Amor para Todos" height="80" />
+             
+             </a>
+             
+<nav class="inicio">
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a class="btn-donar" href="#donar">Donar</a></li>
+    </ul>
+</nav>
+</div>
+</header>
+
+<main>
+   <!--HERO con video-->
+   <section class="hero video-hero">
+      <video class="hero-video" id="heroVideo" loop playsinline>
+        <source src="img/video fundacion.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <h1>No compres amor… ¡Adóptalo!</h1>
+          <p>Adoptar es darle una segunda oportunidad a un corazón.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#donar">Dona Sé parte</a>
+
+          </div>
+        </div> 
+      </section>
+      
+        <section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>¡No te pierdas lo último!</h2>
+          <p>Suscríbete para recibir noticias e historias.</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn primary" type="submit">Suscribirme</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
+
+</main>
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Sobre la fundación</h4>
+        <p> Adoptar es un acto de amor que deja huella </p>
+      </div>
+      <div class="footer-col">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#quienes">Quiénes somos</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#impacto">Impacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <address>
+          Av. Roma 116 <br/>CDMX<br/>
+          <a href="mailto: f.soria@ebc.edu.mx">f.soria@ebc.edu.mx</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">©️ <span id="anio"></span> Fundación Amor para Todos</div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  
+</body>
+</html>
